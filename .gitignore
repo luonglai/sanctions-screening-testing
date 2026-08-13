@@ -1,0 +1,13 @@
+# Real OFAC download -- not checked in; it's large and updates frequently.
+# Anyone cloning this repo should download their own copy (see src/data_loader.py).
+data/raw/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# OS
+.DS_Store
